@@ -7,8 +7,13 @@ https://github.com/user-attachments/assets/0826aded-36b3-4e16-94dc-b9573c698c73
 
 目前在做的，预计学期内做完，留下标题界面（使用vs code进行编译）
 <img width="1920" height="1080" alt="60C8D7B7DAFB051A54F296B052066965" src="https://github.com/user-attachments/assets/320fdddf-b22a-460c-a16d-9f057e8b38f1" />
+<img width="1915" height="1021" alt="1234" src="https://github.com/user-attachments/assets/1c6b09ff-f54b-4e57-9e7e-d5cf75141d66" />
+<img width="1887" height="1055" alt="2333" src="https://github.com/user-attachments/assets/2cc4390f-d1c8-4edb-b464-11f2e3ec9769" />
+<img width="1440" height="804" alt="mmexport1798374578780" src="https://github.com/user-attachments/assets/eff7bce0-7a7f-4bcf-9f28-a6aa5df5b351" />
+<img width="1440" height="822" alt="qq_pic_merged_1798374609824" src="https://github.com/user-attachments/assets/b0ea58e4-50c3-4a08-961d-db67bc0c2cfe" />
 
 排版不尽人意。。。调margin和gap中
+## 26.12.27 update快完工了
 https://github.com/user-attachments/assets/db24473b-5295-40c9-8a20-9ceaf6248715
 
 
