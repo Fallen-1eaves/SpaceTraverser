@@ -14,7 +14,9 @@ https://github.com/user-attachments/assets/0826aded-36b3-4e16-94dc-b9573c698c73
 
 排版不尽人意。。。调margin和gap中
 ## 26.12.27 update快完工了
-https://github.com/user-attachments/assets/db24473b-5295-40c9-8a20-9ceaf6248715
+玩法后面需要调整一下，太枯燥了
+<img width="1440" height="801" alt="qq_pic_merged_1798375110211" src="https://github.com/user-attachments/assets/0e52255c-1b05-4133-8399-380490249fdb" />
+
 
 
 
