@@ -17,6 +17,12 @@ https://github.com/user-attachments/assets/0826aded-36b3-4e16-94dc-b9573c698c73
 玩法后面需要调整一下，太枯燥了
 <img width="1440" height="801" alt="qq_pic_merged_1798375110211" src="https://github.com/user-attachments/assets/0e52255c-1b05-4133-8399-380490249fdb" />
 
+## 26.12.29 update做完了！！！
+正在思考怎么发出来。。已经有了中文和English版本。再润化一下剧情即可^w^,打算未来加后端甚至可以自己导入知识库刷题吧（先做个梦）
+<img width="1907" height="1036" alt="example" src="https://github.com/user-attachments/assets/66b6c6e9-61ed-4500-99a9-8b204c5dfcb7" />
+<img width="1887" height="1017" alt="setting" src="https://github.com/user-attachments/assets/2766ebcf-c073-4fa9-a78f-7b62595c3943" />
+
+
 
 
 
